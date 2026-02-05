@@ -1,0 +1,16 @@
+[
+  {
+    "id": "efe3410b-6e84-4082-b2a2-fd0b36801513",
+    "nome": "Pedra",
+    "origem": "MG",
+    "poder": "Vida",
+    "descobertoEm": "2026-02-05T00:34:58.971Z"
+  },
+  {
+    "id": "8d36ce39-157d-4594-b35c-c7f1553757d8",
+    "nome": "Pedra",
+    "origem": "Mar",
+    "poder": "Vida",
+    "descobertoEm": "2026-02-05T00:37:56.474Z"
+  }
+]
