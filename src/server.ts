@@ -2,7 +2,7 @@ import "reflect-metadata";
 import express from 'express';
 
 import { appDataSource } from "../src/datasource/appDataSource";
-import indexRouter from "./routes";
+import indexRouter from "./routes/index.routes";
 
 const PORT = 6060
 
