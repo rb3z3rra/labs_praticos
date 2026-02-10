@@ -7,20 +7,20 @@ import {
 @Entity("users")
 export class User {
     @PrimaryGeneratedColumn("uuid")
-    id: string;
+    id!: string;
 
     @Column({ type: "varchar", nullable: false, })
-    nome: string;
+    nome!: string;
 
     @Column({ type: "varchar", unique: true })
-    email: string;
+    email!: string;
 
     @Column({ type: "varchar", nullable: false })
-    genero: string;
+    genero!: string;
 
     @Column({ type: "varchar" })
-    password: string;
+    password!: string;
 
     @Column({ type: "boolean", default: true })
-    status: boolean;
+    status!: boolean;
 }

@@ -2,7 +2,7 @@ import "reflect-metadata";
 import express from 'express';
 
 import { appDataSource } from "../src/datasource/appDataSource";
-import userRouter from "./routes/userRoutes";
+import indexRouter from "./routes";
 
 const PORT = 6060
 
@@ -10,7 +10,7 @@ const app = express();
 
 app.use(express.json());
 
-app.use(userRouter);
+app.use(indexRouter);
 
 appDataSource.initialize()
     .then(() => {
